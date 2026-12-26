@@ -1,13 +1,14 @@
+```html
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Preventa VIP · OPPO A40 &amp; Motorola Moto G06</title>
-  <meta name="description" content="2 celulares nuevos en caja (OPPO A40 L 4,000 y Motorola Moto G06 L 3,500). Link de pago VISA y Mastercard sin comisión." />
+  <title>Drops VIP · Celulares y Hallazgos Cool</title>
+  <meta name="description" content="Catálogo VIP de conocidos: OPPO A40, Motorola Moto G06 y nuevos hallazgos cool. Link de pago VISA y Mastercard sin comisión." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Preventa VIP · OPPO A40 (L 4,000) y Motorola Moto G06 (L 3,500)" />
-  <meta property="og:description" content="Nuevos en caja · Pago VISA y Mastercard por link sin comisión · WhatsApp 3171-0020" />
+  <meta property="og:title" content="Drops VIP · OPPO A40 (L 4,000), Moto G06 (L 3,500) y más hallazgos" />
+  <meta property="og:description" content="Nuevos en caja y lotes rotativos · Pago VISA/Mastercard por link sin comisión · WhatsApp oculto hasta tocar el botón" />
   <meta property="og:image" content="https://www.oppo.com/content/dam/oppo/common/mkt/v2-2/a40-a3-a40m-a60/product/red-purple.png" />
   <style>
     :root {
@@ -20,6 +21,7 @@
       --emerald: #22c55e;
       --emerald-glow: rgba(34, 197, 94, 0.28);
       --cyan: #38bdf8;
+      --amber: #f59e0b;
       --border: rgba(255, 255, 255, 0.12);
       --radius: 22px;
     }
@@ -195,14 +197,15 @@
       align-items: center;
     }
     @media (max-width: 720px) { .control-panel { grid-template-columns: 1fr; } }
-    .seg-group { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .panel-stack { display: flex; flex-direction: column; gap: 12px; }
+    .seg-group { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
     .seg-btn {
       background: rgba(255,255,255,0.05);
       color: var(--soft);
       border: 1px solid var(--border);
       padding: 9px 14px;
       border-radius: 12px;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       font-weight: 700;
       cursor: pointer;
       transition: all 0.18s ease;
@@ -230,6 +233,7 @@
       transform-style: preserve-3d;
       transition: transform 0.22s ease, border-color 0.25s ease, box-shadow 0.25s ease;
     }
+    .card.hidden-item { display: none; }
     .card:hover {
       border-color: rgba(255,255,255,0.26);
       box-shadow: 0 26px 56px rgba(0, 0, 0, 0.48);
@@ -249,6 +253,19 @@
       transition: transform 0.35s ease;
     }
     .card:hover .media img { transform: scale(1.04); }
+    .cat-badge {
+      position: absolute;
+      left: 12px; top: 12px;
+      background: rgba(15, 23, 42, 0.88);
+      color: #bae6fd;
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
     .zoom-pill {
       position: absolute;
       right: 12px; bottom: 12px;
@@ -363,7 +380,6 @@
     summary::after { content: "+"; font-size: 1.2rem; color: var(--cyan); }
     details[open] summary::after { content: "−"; }
     details p { margin: 10px 0 0; color: var(--muted); font-size: 0.92rem; }
-    /* Modal / Lightbox compatible con iOS (dialog + fallback .open) */
     dialog.ios-modal {
       display: none;
       position: fixed;
@@ -430,10 +446,10 @@
     <nav class="topbar" aria-label="Navegación">
       <div class="brand">
         <span class="pulse-dot"></span>
-        <span>PREVENTA VIP · CONOCIDOS</span>
+        <span>DROPS VIP · HALLAZGOS &amp; CELULARES</span>
       </div>
       <div class="nav-pills">
-        <a class="nav-pill" href="#equipos">Equipos</a>
+        <a class="nav-pill" href="#equipos">Catálogo</a>
         <a class="nav-pill" href="#comparativa">Comparativa</a>
         <a class="nav-pill" href="#como-funciona">Cómo apartar</a>
         <a class="nav-pill" href="#faq">FAQ</a>
@@ -442,10 +458,10 @@
 
     <section class="hero reveal">
       <div class="hero-main">
-        <span class="tag">Aviso previo · Antes de publicar en redes</span>
-        <h1><span class="grad-text">2 celulares nuevos en caja</span> listos para estrenar</h1>
+        <span class="tag">Catálogo rotativo · Primero para conocidos</span>
+        <h1><span class="grad-text">Celulares nuevos y hallazgos cool</span> en un solo lugar</h1>
         <p class="hero-p">
-          Te los muestro primero a ti antes de pasarlos a Marketplace o grupos abiertos.
+          Arrancamos con <strong>2 celulares nuevos en caja</strong>, y la idea es ir sumando gadgets, café, audio, hogar o piezas únicas conforme salgan.
           Acepto <strong>VISA y Mastercard por link de pago sin comisión (0% recargo)</strong>, transferencia o efectivo.
         </p>
         <div class="trust-row">
@@ -464,13 +480,13 @@
             </svg>
             0% recargo
           </div>
-          <div class="trust-chip">WhatsApp directo: <strong>3171-0020</strong></div>
+          <div class="trust-chip">WhatsApp: <strong>oculto hasta tocar el botón</strong></div>
         </div>
       </div>
 
       <aside class="hero-side">
         <div>
-          <div class="side-title">Resumen exprés</div>
+          <div class="side-title">Drop actual (<span id="activeCount">2</span> items)</div>
           <div class="mini-deal" style="margin-top:12px;">
             <div>
               <strong>OPPO A40</strong>
@@ -486,124 +502,49 @@
             <div class="mini-price">L 3,500</div>
           </div>
         </div>
-        <a class="btn btn-wa" data-model="OPPO A40 (L 4,000) o Motorola Moto G06 (L 3,500)" href="#">
-          Apartar por WhatsApp
-        </a>
+        <button type="button" class="btn btn-wa wa-trigger" data-model="OPPO A40 (L 4,000) o Motorola Moto G06 (L 3,500)">
+          Revelar y abrir WhatsApp
+        </button>
       </aside>
     </section>
 
-    <section class="control-panel reveal" aria-label="Modalidad de pago">
-      <div>
-        <strong>Selecciona cómo prefieres pagar (se actualiza en todos los botones de WhatsApp):</strong>
-        <div class="seg-group" role="group" aria-label="Métodos de pago">
-          <button type="button" class="seg-btn active" data-pay="Link de pago VISA / Mastercard (0% comisión)">
-            Link VISA / Mastercard · 0% comisión
-          </button>
-          <button type="button" class="seg-btn" data-pay="Transferencia bancaria">
-            Transferencia bancaria
-          </button>
-          <button type="button" class="seg-btn" data-pay="Efectivo">
-            Efectivo
-          </button>
+    <section class="control-panel reveal" aria-label="Filtros y modalidad de pago">
+      <div class="panel-stack">
+        <div>
+          <strong>Categoría:</strong>
+          <div class="seg-group" role="group" aria-label="Filtrar por categoría" id="categoryGroup">
+            <button type="button" class="seg-btn active" data-cat="all">Todos</button>
+            <button type="button" class="seg-btn" data-cat="celulares">Celulares</button>
+            <button type="button" class="seg-btn" data-cat="tech">Tech &amp; Audio</button>
+            <button type="button" class="seg-btn" data-cat="hogar">Hogar &amp; Café</button>
+            <button type="button" class="seg-btn" data-cat="edicion">Edición / Colección</button>
+          </div>
+        </div>
+        <div>
+          <strong>Modalidad de pago (se actualiza en todos los botones):</strong>
+          <div class="seg-group" role="group" aria-label="Métodos de pago">
+            <button type="button" class="seg-btn active" data-pay="Link de pago VISA / Mastercard (0% comisión)">
+              Link VISA / Mastercard · 0% comisión
+            </button>
+            <button type="button" class="seg-btn" data-pay="Transferencia bancaria">
+              Transferencia bancaria
+            </button>
+            <button type="button" class="seg-btn" data-pay="Efectivo">
+              Efectivo
+            </button>
+          </div>
         </div>
       </div>
       <div class="panel-actions">
-        <button type="button" class="btn btn-ghost" id="copySummaryBtn">Copiar mensaje para WhatsApp</button>
+        <button type="button" class="btn btn-ghost" id="copySummaryBtn">Copiar resumen</button>
       </div>
     </section>
 
-    <section id="equipos" class="grid">
-      <article class="card tilt-card reveal">
-        <div class="media" onclick="openModal(oppoImg, 'OPPO A40 · Nuevo en caja · L 4,000')">
-          <img src="https://www.oppo.com/content/dam/oppo/common/mkt/v2-2/a40-a3-a40m-a60/product/red-purple.png" alt="OPPO A40 nuevo en caja" />
-          <span class="zoom-pill">Ver foto ampliada</span>
-        </div>
-        <div class="body">
-          <div class="card-head">
-            <div>
-              <h2>OPPO A40</h2>
-              <div class="spec-pills" style="margin-top:6px;">
-                <span class="pill">Nuevo en caja</span>
-                <span class="pill">Sin uso</span>
-                <span class="pill">Grado militar + IP54</span>
-              </div>
-            </div>
-            <div class="price-box">
-              <div class="price">L 4,000</div>
-              <div class="price-note">VISA/MC sin recargo</div>
-            </div>
-          </div>
-
-          <div class="ext-link-row">
-            <span>Imagen oficial:</span>
-            <a class="ext-link" href="https://www.oppo.com/content/dam/oppo/common/mkt/v2-2/a40-a3-a40m-a60/product/red-purple.png" target="_blank" rel="noopener noreferrer">
-              Ver foto OPPO A40 en alta resolución
-            </a>
-          </div>
-
-          <ul class="specs">
-            <li><strong>Memoria</strong>256 GB (RAM ampliable)</li>
-            <li><strong>Pantalla</strong>6.67" HD+ · 90Hz · 1000 nits</li>
-            <li><strong>Cámaras</strong>50 MP princ. / 5 MP frontal</li>
-            <li><strong>Energía</strong>5,100 mAh · 45W SUPERVOOC</li>
-            <li><strong>Procesador</strong>Snapdragon 6s 4G Gen 1</li>
-            <li><strong>Protección</strong>Grado militar e IP54</li>
-          </ul>
-
-          <div class="card-actions">
-            <a class="btn btn-wa" data-model="OPPO A40 (L 4,000)" href="#">Pedir OPPO A40 por WhatsApp</a>
-            <button type="button" class="btn btn-ghost" onclick="copyModelMsg('OPPO A40 (L 4,000)')">Copiar</button>
-          </div>
-        </div>
-      </article>
-
-      <article class="card tilt-card reveal">
-        <div class="media" onclick="openModal(motoImg, 'Motorola Moto G06 · Totalmente nuevo y sellado · L 3,500')">
-          <img src="https://assets.motorola.com/global/lagos/motorola_g06_highlight_m_.png" alt="Motorola Moto G06 nuevo en caja" />
-          <span class="zoom-pill">Ver foto ampliada</span>
-        </div>
-        <div class="body">
-          <div class="card-head">
-            <div>
-              <h2>Motorola Moto G06</h2>
-              <div class="spec-pills" style="margin-top:6px;">
-                <span class="pill">Nuevo en caja</span>
-                <span class="pill">Sellado</span>
-                <span class="pill">Dolby Atmos</span>
-              </div>
-            </div>
-            <div class="price-box">
-              <div class="price">L 3,500</div>
-              <div class="price-note">VISA/MC sin recargo</div>
-            </div>
-          </div>
-
-          <div class="ext-link-row">
-            <span>Imagen oficial:</span>
-            <a class="ext-link" href="https://assets.motorola.com/global/lagos/motorola_g06_highlight_m_.png" target="_blank" rel="noopener noreferrer">
-              Ver foto Motorola Moto G06 en alta resolución
-            </a>
-          </div>
-
-          <ul class="specs">
-            <li><strong>Pantalla</strong>6.88" HD+ · 120Hz · Gorilla Glass 3</li>
-            <li><strong>Cámaras</strong>50 MP IA / 8 MP frontal</li>
-            <li><strong>Batería</strong>5,200 mAh larga duración</li>
-            <li><strong>Audio</strong>Estéreo Dolby Atmos</li>
-            <li><strong>Procesador</strong>MediaTek Helio G81 Extreme</li>
-            <li><strong>Sistema</strong>Android 15 · IP64</li>
-          </ul>
-
-          <div class="card-actions">
-            <a class="btn btn-wa" data-model="Motorola Moto G06 (L 3,500)" href="#">Pedir Moto G06 por WhatsApp</a>
-            <button type="button" class="btn btn-ghost" onclick="copyModelMsg('Motorola Moto G06 (L 3,500)')">Copiar</button>
-          </div>
-        </div>
-      </article>
-    </section>
+    <!-- Catálogo renderizado desde CATALOG_ITEMS para agregar nuevos ítems fácilmente -->
+    <section id="equipos" class="grid" aria-live="polite"></section>
 
     <section id="comparativa" class="section reveal">
-      <h2 class="section-title">Comparativa rápida</h2>
+      <h2 class="section-title">Comparativa de celulares activos</h2>
       <div class="table-wrap">
         <table>
           <thead>
@@ -650,12 +591,12 @@
     </section>
 
     <section id="como-funciona" class="section reveal">
-      <h2 class="section-title">Cómo cerrar la compra en 3 pasos</h2>
+      <h2 class="section-title">Cómo apartar un ítem en 3 pasos</h2>
       <div class="steps">
         <div class="step">
           <div class="step-num">1</div>
-          <h3>Confirma disponibilidad</h3>
-          <p>Escríbeme al <strong>3171-0020</strong> para apartar el equipo antes de que pase a venta abierta.</p>
+          <h3>Toca el botón de WhatsApp</h3>
+          <p>Revela el contacto al momento y manda el mensaje con el ítem y tu método de pago preferido.</p>
         </div>
         <div class="step">
           <div class="step-num">2</div>
@@ -674,16 +615,16 @@
       <h2 class="section-title">Preguntas rápidas</h2>
       <div class="faq-list">
         <details>
+          <summary>¿Van a entrar más cosas aparte de celulares?</summary>
+          <p>Sí. El catálogo está pensado para rotar hallazgos cool (tech, audio, café, hogar o piezas especiales) cuando consiga buenos lotes.</p>
+        </details>
+        <details>
           <summary>¿Realmente no hay recargo por pagar con VISA o Mastercard?</summary>
-          <p>Correcto: el precio publicado (L 4,000 o L 3,500) se mantiene sin comisión adicional mediante link de pago.</p>
+          <p>Correcto: el precio publicado se mantiene sin comisión adicional mediante link de pago.</p>
         </details>
         <details>
-          <summary>¿Puedo apartar el equipo antes de que se publique en redes?</summary>
-          <p>Sí, esta preventa es primero para conocidos. Escríbeme al 3171-0020 para validar stock en el momento.</p>
-        </details>
-        <details>
-          <summary>¿Cómo reviso las fotos originales del modelo?</summary>
-          <p>Toca cualquier imagen para abrir el visor ampliado o usa los enlaces directos a las imágenes oficiales de OPPO y Motorola.</p>
+          <summary>¿Cómo reviso las fotos originales del ítem?</summary>
+          <p>Toca cualquier imagen para abrir el visor ampliado o usa el enlace directo a la imagen.</p>
         </details>
       </div>
     </section>
@@ -706,44 +647,95 @@
   <div class="dock">
     <div class="dock-inner">
       <div class="dock-meta">
-        <strong>OPPO A40</strong> L 4,000 · <strong>Moto G06</strong> L 3,500 · <span id="dockPay">Link VISA/MC 0% comisión</span>
+        <strong>Drops VIP</strong> · <span id="dockCount">2 items</span> · <span id="dockPay">Link VISA/MC 0% comisión</span>
       </div>
-      <a class="btn btn-wa" style="padding:10px 18px;" data-model="OPPO A40 o Motorola Moto G06" href="#">
-        WhatsApp 3171-0020
-      </a>
+      <button type="button" class="btn btn-wa wa-trigger" style="padding:10px 18px;" data-model="un ítem del catálogo VIP">
+        WhatsApp (oculto)
+      </button>
     </div>
   </div>
 
   <script>
-    const WHATSAPP_NUMBER = "50431710020";
-    const oppoImg = "https://www.oppo.com/content/dam/oppo/common/mkt/v2-2/a40-a3-a40m-a60/product/red-purple.png";
-    const motoImg = "https://assets.motorola.com/global/lagos/motorola_g06_highlight_m_.png";
-    let selectedPay = "Link de pago VISA / Mastercard (0% comisión)";
+    // =========================================================================
+    // AGREGA O QUITA ÍTEMS AQUÍ (categorías: celulares | tech | hogar | edicion)
+    // =========================================================================
+    const CATALOG_ITEMS = [
+      {
+        id: "oppo-a40",
+        category: "celulares",
+        categoryLabel: "Celulares",
+        name: "OPPO A40",
+        priceLabel: "L 4,000",
+        priceNote: "VISA/MC sin recargo",
+        pills: ["Nuevo en caja", "Sin uso", "Grado militar + IP54"],
+        image: "https://www.oppo.com/content/dam/oppo/common/mkt/v2-2/a40-a3-a40m-a60/product/red-purple.png",
+        imageLabel: "Ver foto OPPO A40 en alta resolución",
+        caption: "OPPO A40 · Nuevo en caja · L 4,000",
+        specs: [
+          ["Memoria", "256 GB (RAM ampliable)"],
+          ["Pantalla", '6.67" HD+ · 90Hz · 1000 nits'],
+          ["Cámaras", "50 MP princ. / 5 MP frontal"],
+          ["Energía", "5,100 mAh · 45W SUPERVOOC"],
+          ["Procesador", "Snapdragon 6s 4G Gen 1"],
+          ["Protección", "Grado militar e IP54"]
+        ]
+      },
+      {
+        id: "moto-g06",
+        category: "celulares",
+        categoryLabel: "Celulares",
+        name: "Motorola Moto G06",
+        priceLabel: "L 3,500",
+        priceNote: "VISA/MC sin recargo",
+        pills: ["Nuevo en caja", "Sellado", "Dolby Atmos"],
+        image: "https://assets.motorola.com/global/lagos/motorola_g06_highlight_m_.png",
+        imageLabel: "Ver foto Motorola Moto G06 en alta resolución",
+        caption: "Motorola Moto G06 · Totalmente nuevo y sellado · L 3,500",
+        specs: [
+          ["Pantalla", '6.88" HD+ · 120Hz · Gorilla Glass 3'],
+          ["Cámaras", "50 MP IA / 8 MP frontal"],
+          ["Batería", "5,200 mAh larga duración"],
+          ["Audio", "Estéreo Dolby Atmos"],
+          ["Procesador", "MediaTek Helio G81 Extreme"],
+          ["Sistema", "Android 15 · IP64"]
+        ]
+      }
+    ];
 
-    const segButtons = document.querySelectorAll(".seg-btn");
+    const _k = [54, 49, 53, 52, 50, 56, 50, 49, 49, 51, 49];
+    let selectedPay = "Link de pago VISA / Mastercard (0% comisión)";
+    let selectedCategory = "all";
+
+    const gridEl = document.getElementById("equipos");
     const dockPay = document.getElementById("dockPay");
+    const dockCount = document.getElementById("dockCount");
+    const activeCount = document.getElementById("activeCount");
     const toast = document.getElementById("toast");
+
+    function getWaNumber() {
+      return _k.map((n) => String.fromCharCode(n - 1)).join("");
+    }
 
     function showToast(text) {
       toast.textContent = text;
       toast.classList.add("show");
       clearTimeout(window.__toastTimer);
-      window.__toastTimer = setTimeout(() => toast.classList.remove("show"), 1900);
+      window.__toastTimer = setTimeout(() => toast.classList.remove("show"), 2200);
     }
 
     function buildMessage(model) {
-      return `Hola, te escribo por la preventa de conocidos: me interesa el ${model}. Modalidad: ${selectedPay}. ¿Sigue disponible para enviarme el link de pago?`;
+      return `Hola, te escribo por el catálogo VIP de conocidos: me interesa ${model}. Modalidad: ${selectedPay}. ¿Sigue disponible para enviarme el link de pago?`;
     }
 
-    function syncWhatsApp() {
-      dockPay.textContent = selectedPay;
-      document.querySelectorAll(".btn-wa").forEach((btn) => {
-        const model = btn.dataset.model || "celulares nuevos en caja";
-        const msg = buildMessage(model);
-        btn.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
-        btn.target = "_blank";
-        btn.rel = "noopener";
-      });
+    function openWhatsApp(model, triggerEl) {
+      const num = getWaNumber();
+      const msg = buildMessage(model);
+      const url = `https://wa.me/${num}?text=${encodeURIComponent(msg)}`;
+      if (triggerEl && triggerEl.closest(".dock")) {
+        triggerEl.textContent = `WhatsApp · +504 ${num.slice(3, 7)}-${num.slice(7)}`;
+      }
+      showToast(`Abriendo WhatsApp (+504 ${num.slice(3, 7)}-${num.slice(7)})`);
+      window.open(url, "_blank", "noopener,noreferrer");
     }
 
     async function copyText(text, label = "Mensaje copiado") {
@@ -757,6 +749,85 @@
 
     function copyModelMsg(model) {
       copyText(buildMessage(model), `Mensaje de ${model} copiado`);
+    }
+
+    function renderCatalog() {
+      const filtered = selectedCategory === "all"
+        ? CATALOG_ITEMS
+        : CATALOG_ITEMS.filter((item) => item.category === selectedCategory);
+
+      activeCount.textContent = String(CATALOG_ITEMS.length);
+      dockCount.textContent = `${filtered.length} ${filtered.length === 1 ? "ítem" : "ítems"}`;
+
+      if (!filtered.length) {
+        gridEl.innerHTML = `<div class="step" style="grid-column:1/-1;"><h3>Sin ítems en esta categoría por ahora</h3><p>Pronto se sumarán más hallazgos cool. Toca <strong>Todos</strong> para ver los celulares disponibles.</p></div>`;
+        return;
+      }
+
+      gridEl.innerHTML = filtered.map((item) => {
+        const pillsHtml = item.pills.map((p) => `<span class="pill">${p}</span>`).join("");
+        const specsHtml = item.specs.map(([k, v]) => `<li><strong>${k}</strong>${v}</li>`).join("");
+        const modelLabel = `${item.name} (${item.priceLabel})`;
+        return `
+          <article class="card tilt-card reveal visible">
+            <div class="media" onclick="openModal('${item.image}', '${item.caption}')">
+              <span class="cat-badge">${item.categoryLabel}</span>
+              <img src="${item.image}" alt="${item.name}" />
+              <span class="zoom-pill">Ver foto ampliada</span>
+            </div>
+            <div class="body">
+              <div class="card-head">
+                <div>
+                  <h2>${item.name}</h2>
+                  <div class="spec-pills" style="margin-top:6px;">${pillsHtml}</div>
+                </div>
+                <div class="price-box">
+                  <div class="price">${item.priceLabel}</div>
+                  <div class="price-note">${item.priceNote}</div>
+                </div>
+              </div>
+              <div class="ext-link-row">
+                <span>Imagen:</span>
+                <a class="ext-link" href="${item.image}" target="_blank" rel="noopener noreferrer">${item.imageLabel}</a>
+              </div>
+              <ul class="specs">${specsHtml}</ul>
+              <div class="card-actions">
+                <button type="button" class="btn btn-wa wa-trigger" data-model="${modelLabel}">Pedir ${item.name} por WhatsApp</button>
+                <button type="button" class="btn btn-ghost" onclick="copyModelMsg('${modelLabel}')">Copiar</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      bindTriggersAndTilt();
+    }
+
+    function bindTriggersAndTilt() {
+      document.querySelectorAll(".wa-trigger").forEach((btn) => {
+        if (btn.dataset.bound) return;
+        btn.dataset.bound = "1";
+        btn.addEventListener("click", () => {
+          const model = btn.dataset.model || "un ítem del catálogo VIP";
+          openWhatsApp(model, btn);
+        });
+      });
+
+      if (window.matchMedia("(pointer: fine)").matches) {
+        document.querySelectorAll(".tilt-card").forEach((card) => {
+          if (card.dataset.tiltBound) return;
+          card.dataset.tiltBound = "1";
+          card.addEventListener("mousemove", (e) => {
+            const r = card.getBoundingClientRect();
+            const x = (e.clientX - r.left) / r.width - 0.5;
+            const y = (e.clientY - r.top) / r.height - 0.5;
+            card.style.transform = `perspective(900px) rotateX(${(-y * 4).toFixed(2)}deg) rotateY(${(x * 4).toFixed(2)}deg) translateY(-4px)`;
+          });
+          card.addEventListener("mouseleave", () => {
+            card.style.transform = "";
+          });
+        });
+      }
     }
 
     function openModal(src, caption) {
@@ -785,34 +856,32 @@
       backdrop.classList.remove("open");
     }
 
-    segButtons.forEach((btn) => {
+    document.querySelectorAll("#categoryGroup .seg-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
-        segButtons.forEach((b) => b.classList.remove("active"));
+        document.querySelectorAll("#categoryGroup .seg-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        selectedCategory = btn.dataset.cat;
+        renderCatalog();
+      });
+    });
+
+    document.querySelectorAll("[data-pay]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-pay]").forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
         selectedPay = btn.dataset.pay;
-        syncWhatsApp();
+        dockPay.textContent = selectedPay;
         showToast("Modalidad actualizada");
       });
     });
 
     document.getElementById("copySummaryBtn").addEventListener("click", () => {
-      const msg = `Preventa para conocidos (${selectedPay}): OPPO A40 L 4,000 / Moto G06 L 3,500. Escríbeme al 3171-0020.`;
-      copyText(msg, "Resumen copiado para WhatsApp");
+      const list = CATALOG_ITEMS.map((i) => `${i.name} (${i.priceLabel})`).join(" · ");
+      copyText(`Drops VIP (${selectedPay}): ${list}.`, "Resumen copiado para WhatsApp");
     });
 
-    if (window.matchMedia("(pointer: fine)").matches) {
-      document.querySelectorAll(".tilt-card").forEach((card) => {
-        card.addEventListener("mousemove", (e) => {
-          const r = card.getBoundingClientRect();
-          const x = (e.clientX - r.left) / r.width - 0.5;
-          const y = (e.clientY - r.top) / r.height - 0.5;
-          card.style.transform = `perspective(900px) rotateX(${(-y * 4).toFixed(2)}deg) rotateY(${(x * 4).toFixed(2)}deg) translateY(-4px)`;
-        });
-        card.addEventListener("mouseleave", () => {
-          card.style.transform = "";
-        });
-      });
-    }
+    renderCatalog();
+    bindTriggersAndTilt();
 
     if ("IntersectionObserver" in window) {
       const io = new IntersectionObserver((entries) => {
@@ -827,8 +896,7 @@
     } else {
       document.querySelectorAll(".reveal").forEach((el) => el.classList.add("visible"));
     }
-
-    syncWhatsApp();
   </script>
 </body>
 </html>
+```
