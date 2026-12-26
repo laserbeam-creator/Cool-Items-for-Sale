@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Preventa VIP · OPPO A40 &amp; Motorola Moto G06</title>
+  <meta name="description" content="2 celulares nuevos en caja (OPPO A40 L 4,000 y Motorola Moto G06 L 3,500). Link de pago VISA y Mastercard sin comisión." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Preventa VIP · OPPO A40 (L 4,000) y Motorola Moto G06 (L 3,500)" />
+  <meta property="og:description" content="Nuevos en caja · Pago VISA y Mastercard por link sin comisión · WhatsApp 3171-0020" />
+  <meta property="og:image" content="https://www.oppo.com/content/dam/oppo/common/mkt/v2-2/a40-a3-a40m-a60/product/red-purple.png" />
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: rgba(15, 23, 42, 0.80);
+      --card: rgba(17, 24, 39, 0.90);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --soft: #cbd5e1;
+      --emerald: #22c55e;
+      --emerald-glow: rgba(34, 197, 94, 0.28);
+      --cyan: #38bdf8;
+      --border: rgba(255, 255, 255, 0.12);
+      --radius: 22px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+    .ambient {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(circle at 12% 14%, rgba(168, 85, 247, 0.19), transparent 42%),
+        radial-gradient(circle at 88% 18%, rgba(245, 158, 11, 0.16), transparent 40%),
+        radial-gradient(circle at 50% 88%, rgba(34, 197, 94, 0.15), transparent 45%);
+    }
+    .wrap {
+      position: relative;
+      z-index: 1;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 26px 18px 116px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 18px;
+      border-radius: 999px;
+      background: var(--surface);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 0.94rem;
+      letter-spacing: -0.01em;
+    }
+    .pulse-dot {
+      width: 9px; height: 9px; border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 0 0 var(--emerald-glow);
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.65); }
+      70% { box-shadow: 0 0 0 10px rgba(34, 197, 94, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+    }
+    .nav-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .nav-pill {
+      color: var(--soft);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+    }
+    .nav-pill:hover {
+      color: #fff;
+      border-color: var(--border);
+      background: rgba(255,255,255,0.06);
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+    @media (max-width: 860px) { .hero { grid-template-columns: 1fr; } }
+    .hero-main {
+      background: linear-gradient(145deg, rgba(17, 24, 39, 0.94), rgba(15, 23, 42, 0.74));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-main::after {
+      content: "";
+      position: absolute;
+      top: -90px; right: -90px;
+      width: 260px; height: 260px;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.20), transparent 70%);
+      pointer-events: none;
+    }
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      background: rgba(34, 197, 94, 0.14);
+      color: #86efac;
+      border: 1px solid rgba(34, 197, 94, 0.35);
+    }
+    h1 {
+      margin: 14px 0 10px;
+      font-size: clamp(2rem, 4.4vw, 3.15rem);
+      line-height: 1.07;
+      letter-spacing: -0.03em;
+    }
+    .grad-text {
+      background: linear-gradient(90deg, #ffffff 0%, #7dd3fc 55%, #86efac 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-p { color: var(--soft); font-size: 1.02rem; margin: 0 0 20px; max-width: 58ch; }
+    .trust-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .trust-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 13px;
+      border-radius: 12px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--border);
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+    .hero-side {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .side-title { font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 700; }
+    .mini-deal {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--border);
+    }
+    .mini-deal strong { display: block; font-size: 0.98rem; }
+    .mini-deal span { font-size: 0.82rem; color: var(--muted); }
+    .mini-price { font-size: 1.25rem; font-weight: 800; color: var(--emerald); }
+    .control-panel {
+      margin-top: 24px;
+      background: var(--surface);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 16px;
+      align-items: center;
+    }
+    @media (max-width: 720px) { .control-panel { grid-template-columns: 1fr; } }
+    .seg-group { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .seg-btn {
+      background: rgba(255,255,255,0.05);
+      color: var(--soft);
+      border: 1px solid var(--border);
+      padding: 9px 14px;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .seg-btn.active {
+      background: rgba(56, 189, 248, 0.18);
+      color: #e0f2fe;
+      border-color: rgba(56, 189, 248, 0.65);
+      box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.25);
+    }
+    .panel-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+      gap: 24px;
+      margin-top: 26px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transform-style: preserve-3d;
+      transition: transform 0.22s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .card:hover {
+      border-color: rgba(255,255,255,0.26);
+      box-shadow: 0 26px 56px rgba(0, 0, 0, 0.48);
+    }
+    .media {
+      position: relative;
+      aspect-ratio: 16 / 11;
+      background: radial-gradient(circle at 50% 45%, #1e293b 0%, #020617 78%);
+      overflow: hidden;
+      cursor: zoom-in;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .media img {
+      width: 100%; height: 100%; object-fit: contain; padding: 14px;
+      transition: transform 0.35s ease;
+    }
+    .card:hover .media img { transform: scale(1.04); }
+    .zoom-pill {
+      position: absolute;
+      right: 12px; bottom: 12px;
+      background: rgba(2, 6, 23, 0.82);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.18);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+    .body { padding: 22px; display: flex; flex-direction: column; gap: 14px; flex: 1; }
+    .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .card-head h2 { margin: 0; font-size: 1.45rem; letter-spacing: -0.02em; }
+    .price-box { text-align: right; }
+    .price { font-size: 1.7rem; font-weight: 900; color: var(--emerald); line-height: 1; }
+    .price-note { font-size: 0.75rem; color: var(--muted); margin-top: 4px; }
+    .spec-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .pill {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: rgba(255,255,255,0.06);
+      color: var(--soft);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .ext-link-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.24);
+      font-size: 0.85rem;
+    }
+    .ext-link {
+      color: #7dd3fc;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .ext-link:hover { color: #bae6fd; }
+    .specs { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; font-size: 0.88rem; color: var(--soft); }
+    @media (max-width: 500px) { .specs { grid-template-columns: 1fr; } }
+    .specs li {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.06);
+      padding: 8px 10px;
+      border-radius: 10px;
+    }
+    .specs strong { color: #fff; display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.75; }
+    .card-actions { display: grid; grid-template-columns: 1fr auto; gap: 10px; margin-top: auto; padding-top: 6px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 16px; border-radius: 14px; font-weight: 800; font-size: 0.94rem;
+      text-decoration: none; border: 0; cursor: pointer; transition: all 0.18s ease;
+    }
+    .btn-wa {
+      background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+      color: #052e16;
+      box-shadow: 0 10px 24px rgba(34, 197, 94, 0.24);
+    }
+    .btn-wa:hover { transform: translateY(-1px); filter: brightness(1.06); }
+    .btn-ghost {
+      background: rgba(255,255,255,0.08);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-ghost:hover { background: rgba(255,255,255,0.14); }
+    .section { margin-top: 40px; }
+    .section-title { font-size: 1.35rem; margin: 0 0 14px; letter-spacing: -0.02em; }
+    .table-wrap {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+    table { width: 100%; border-collapse: collapse; min-width: 560px; font-size: 0.92rem; }
+    th, td { padding: 14px 18px; text-align: left; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; background: rgba(255,255,255,0.02); }
+    tr:last-child td { border-bottom: 0; }
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .step {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+    }
+    .step-num {
+      width: 30px; height: 30px; border-radius: 9px;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-weight: 900; font-size: 0.88rem;
+      background: rgba(56, 189, 248, 0.16); color: var(--cyan);
+      margin-bottom: 10px;
+    }
+    .step h3 { margin: 0 0 6px; font-size: 1.04rem; }
+    .step p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+    .faq-list { display: grid; gap: 10px; }
+    details {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 18px;
+    }
+    summary { cursor: pointer; font-weight: 700; color: #fff; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+    summary::after { content: "+"; font-size: 1.2rem; color: var(--cyan); }
+    details[open] summary::after { content: "−"; }
+    details p { margin: 10px 0 0; color: var(--muted); font-size: 0.92rem; }
+    /* Modal / Lightbox compatible con iOS (dialog + fallback .open) */
+    dialog.ios-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      margin: auto;
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 22px;
+      background: #020617;
+      color: var(--text);
+      padding: 16px;
+      max-width: min(94vw, 860px);
+      width: calc(100% - 28px);
+      max-height: 92vh;
+      z-index: 90;
+      overflow: auto;
+    }
+    dialog.ios-modal[open],
+    dialog.ios-modal.open { display: block; }
+    dialog.ios-modal::backdrop { background: rgba(2, 6, 23, 0.84); backdrop-filter: blur(6px); }
+    .modal-backdrop-fallback {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.84);
+      z-index: 80;
+    }
+    .modal-backdrop-fallback.open { display: block; }
+    dialog.ios-modal img { width: 100%; max-height: 70vh; object-fit: contain; border-radius: 14px; background: #000; }
+    .toast {
+      position: fixed;
+      left: 50%; bottom: 88px;
+      transform: translateX(-50%) translateY(20px);
+      background: #0f172a; color: #fff;
+      border: 1px solid rgba(34, 197, 94, 0.5);
+      padding: 10px 18px; border-radius: 999px;
+      font-size: 0.88rem; font-weight: 700;
+      opacity: 0; pointer-events: none;
+      transition: all 0.25s ease; z-index: 95;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+    .dock {
+      position: fixed; left: 0; right: 0; bottom: 0;
+      background: rgba(7, 11, 20, 0.92);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-top: 1px solid var(--border);
+      padding: 12px 18px; z-index: 40;
+    }
+    .dock-inner {
+      max-width: 1140px; margin: 0 auto;
+      display: flex; flex-wrap: wrap; gap: 12px;
+      align-items: center; justify-content: space-between;
+    }
+    .dock-meta { font-size: 0.9rem; color: var(--soft); }
+    .dock-meta strong { color: #fff; }
+    .reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.55s ease, transform 0.55s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body>
+  <div class="ambient"></div>
+
+  <div class="wrap">
+    <nav class="topbar" aria-label="Navegación">
+      <div class="brand">
+        <span class="pulse-dot"></span>
+        <span>PREVENTA VIP · CONOCIDOS</span>
+      </div>
+      <div class="nav-pills">
+        <a class="nav-pill" href="#equipos">Equipos</a>
+        <a class="nav-pill" href="#comparativa">Comparativa</a>
+        <a class="nav-pill" href="#como-funciona">Cómo apartar</a>
+        <a class="nav-pill" href="#faq">FAQ</a>
+      </div>
+    </nav>
+
+    <section class="hero reveal">
+      <div class="hero-main">
+        <span class="tag">Aviso previo · Antes de publicar en redes</span>
+        <h1><span class="grad-text">2 celulares nuevos en caja</span> listos para estrenar</h1>
+        <p class="hero-p">
+          Te los muestro primero a ti antes de pasarlos a Marketplace o grupos abiertos.
+          Acepto <strong>VISA y Mastercard por link de pago sin comisión (0% recargo)</strong>, transferencia o efectivo.
+        </p>
+        <div class="trust-row">
+          <div class="trust-chip">
+            <svg width="36" height="15" viewBox="0 0 64 24" aria-label="VISA">
+              <rect width="64" height="24" rx="4" fill="#1a1f71"/>
+              <text x="32" y="16" fill="#fff" font-family="Arial,sans-serif" font-size="12" font-weight="800" text-anchor="middle">VISA</text>
+            </svg>
+            0% recargo
+          </div>
+          <div class="trust-chip">
+            <svg width="36" height="15" viewBox="0 0 64 24" aria-label="Mastercard">
+              <rect width="64" height="24" rx="4" fill="#1e293b"/>
+              <circle cx="26" cy="12" r="7" fill="#eb001b"/>
+              <circle cx="38" cy="12" r="7" fill="#f79e1b" fill-opacity="0.92"/>
+            </svg>
+            0% recargo
+          </div>
+          <div class="trust-chip">WhatsApp directo: <strong>3171-0020</strong></div>
+        </div>
+      </div>
+
+      <aside class="hero-side">
+        <div>
+          <div class="side-title">Resumen exprés</div>
+          <div class="mini-deal" style="margin-top:12px;">
+            <div>
+              <strong>OPPO A40</strong>
+              <span>256 GB · 45W SUPERVOOC</span>
+            </div>
+            <div class="mini-price">L 4,000</div>
+          </div>
+          <div class="mini-deal" style="margin-top:10px;">
+            <div>
+              <strong>Motorola Moto G06</strong>
+              <span>120Hz · Dolby Atmos · IP64</span>
+            </div>
+            <div class="mini-price">L 3,500</div>
+          </div>
+        </div>
+        <a class="btn btn-wa" data-model="OPPO A40 (L 4,000) o Motorola Moto G06 (L 3,500)" href="#">
+          Apartar por WhatsApp
+        </a>
+      </aside>
+    </section>
+
+    <section class="control-panel reveal" aria-label="Modalidad de pago">
+      <div>
+        <strong>Selecciona cómo prefieres pagar (se actualiza en todos los botones de WhatsApp):</strong>
+        <div class="seg-group" role="group" aria-label="Métodos de pago">
+          <button type="button" class="seg-btn active" data-pay="Link de pago VISA / Mastercard (0% comisión)">
+            Link VISA / Mastercard · 0% comisión
+          </button>
+          <button type="button" class="seg-btn" data-pay="Transferencia bancaria">
+            Transferencia bancaria
+          </button>
+          <button type="button" class="seg-btn" data-pay="Efectivo">
+            Efectivo
+          </button>
+        </div>
+      </div>
+      <div class="panel-actions">
+        <button type="button" class="btn btn-ghost" id="copySummaryBtn">Copiar mensaje para WhatsApp</button>
+      </div>
+    </section>
+
+    <section id="equipos" class="grid">
+      <article class="card tilt-card reveal">
+        <div class="media" onclick="openModal(oppoImg, 'OPPO A40 · Nuevo en caja · L 4,000')">
+          <img src="https://www.oppo.com/content/dam/oppo/common/mkt/v2-2/a40-a3-a40m-a60/product/red-purple.png" alt="OPPO A40 nuevo en caja" />
+          <span class="zoom-pill">Ver foto ampliada</span>
+        </div>
+        <div class="body">
+          <div class="card-head">
+            <div>
+              <h2>OPPO A40</h2>
+              <div class="spec-pills" style="margin-top:6px;">
+                <span class="pill">Nuevo en caja</span>
+                <span class="pill">Sin uso</span>
+                <span class="pill">Grado militar + IP54</span>
+              </div>
+            </div>
+            <div class="price-box">
+              <div class="price">L 4,000</div>
+              <div class="price-note">VISA/MC sin recargo</div>
+            </div>
+          </div>
+
+          <div class="ext-link-row">
+            <span>Imagen oficial:</span>
+            <a class="ext-link" href="https://www.oppo.com/content/dam/oppo/common/mkt/v2-2/a40-a3-a40m-a60/product/red-purple.png" target="_blank" rel="noopener noreferrer">
+              Ver foto OPPO A40 en alta resolución
+            </a>
+          </div>
+
+          <ul class="specs">
+            <li><strong>Memoria</strong>256 GB (RAM ampliable)</li>
+            <li><strong>Pantalla</strong>6.67" HD+ · 90Hz · 1000 nits</li>
+            <li><strong>Cámaras</strong>50 MP princ. / 5 MP frontal</li>
+            <li><strong>Energía</strong>5,100 mAh · 45W SUPERVOOC</li>
+            <li><strong>Procesador</strong>Snapdragon 6s 4G Gen 1</li>
+            <li><strong>Protección</strong>Grado militar e IP54</li>
+          </ul>
+
+          <div class="card-actions">
+            <a class="btn btn-wa" data-model="OPPO A40 (L 4,000)" href="#">Pedir OPPO A40 por WhatsApp</a>
+            <button type="button" class="btn btn-ghost" onclick="copyModelMsg('OPPO A40 (L 4,000)')">Copiar</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card tilt-card reveal">
+        <div class="media" onclick="openModal(motoImg, 'Motorola Moto G06 · Totalmente nuevo y sellado · L 3,500')">
+          <img src="https://assets.motorola.com/global/lagos/motorola_g06_highlight_m_.png" alt="Motorola Moto G06 nuevo en caja" />
+          <span class="zoom-pill">Ver foto ampliada</span>
+        </div>
+        <div class="body">
+          <div class="card-head">
+            <div>
+              <h2>Motorola Moto G06</h2>
+              <div class="spec-pills" style="margin-top:6px;">
+                <span class="pill">Nuevo en caja</span>
+                <span class="pill">Sellado</span>
+                <span class="pill">Dolby Atmos</span>
+              </div>
+            </div>
+            <div class="price-box">
+              <div class="price">L 3,500</div>
+              <div class="price-note">VISA/MC sin recargo</div>
+            </div>
+          </div>
+
+          <div class="ext-link-row">
+            <span>Imagen oficial:</span>
+            <a class="ext-link" href="https://assets.motorola.com/global/lagos/motorola_g06_highlight_m_.png" target="_blank" rel="noopener noreferrer">
+              Ver foto Motorola Moto G06 en alta resolución
+            </a>
+          </div>
+
+          <ul class="specs">
+            <li><strong>Pantalla</strong>6.88" HD+ · 120Hz · Gorilla Glass 3</li>
+            <li><strong>Cámaras</strong>50 MP IA / 8 MP frontal</li>
+            <li><strong>Batería</strong>5,200 mAh larga duración</li>
+            <li><strong>Audio</strong>Estéreo Dolby Atmos</li>
+            <li><strong>Procesador</strong>MediaTek Helio G81 Extreme</li>
+            <li><strong>Sistema</strong>Android 15 · IP64</li>
+          </ul>
+
+          <div class="card-actions">
+            <a class="btn btn-wa" data-model="Motorola Moto G06 (L 3,500)" href="#">Pedir Moto G06 por WhatsApp</a>
+            <button type="button" class="btn btn-ghost" onclick="copyModelMsg('Motorola Moto G06 (L 3,500)')">Copiar</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="comparativa" class="section reveal">
+      <h2 class="section-title">Comparativa rápida</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Característica</th>
+              <th>OPPO A40 (L 4,000)</th>
+              <th>Motorola Moto G06 (L 3,500)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Pantalla</td>
+              <td>6.67" HD+ · 90Hz (1000 nits)</td>
+              <td>6.88" HD+ · 120Hz (Gorilla Glass 3)</td>
+            </tr>
+            <tr>
+              <td>Batería y carga</td>
+              <td>5,100 mAh · Carga rápida 45W SUPERVOOC</td>
+              <td>5,200 mAh · Larga duración</td>
+            </tr>
+            <tr>
+              <td>Cámaras</td>
+              <td>50 MP principal / 5 MP frontal</td>
+              <td>50 MP IA / 8 MP frontal</td>
+            </tr>
+            <tr>
+              <td>Procesador / SO</td>
+              <td>Snapdragon 6s 4G Gen 1</td>
+              <td>MediaTek Helio G81 Extreme · Android 15</td>
+            </tr>
+            <tr>
+              <td>Extras</td>
+              <td>Resistencia grado militar + IP54</td>
+              <td>Parlantes estéreo Dolby Atmos + IP64</td>
+            </tr>
+            <tr>
+              <td>Enlace de imagen</td>
+              <td><a class="ext-link" href="https://www.oppo.com/content/dam/oppo/common/mkt/v2-2/a40-a3-a40m-a60/product/red-purple.png" target="_blank" rel="noopener noreferrer">Abrir foto OPPO A40</a></td>
+              <td><a class="ext-link" href="https://assets.motorola.com/global/lagos/motorola_g06_highlight_m_.png" target="_blank" rel="noopener noreferrer">Abrir foto Moto G06</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="como-funciona" class="section reveal">
+      <h2 class="section-title">Cómo cerrar la compra en 3 pasos</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Confirma disponibilidad</h3>
+          <p>Escríbeme al <strong>3171-0020</strong> para apartar el equipo antes de que pase a venta abierta.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Paga sin comisión</h3>
+          <p>Te envío el <strong>link de pago VISA / Mastercard (0% recargo)</strong> o coordinamos transferencia / efectivo.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Entrega coordinada</h3>
+          <p>Acordamos entrega presencial o envío una vez validado el pago.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section reveal">
+      <h2 class="section-title">Preguntas rápidas</h2>
+      <div class="faq-list">
+        <details>
+          <summary>¿Realmente no hay recargo por pagar con VISA o Mastercard?</summary>
+          <p>Correcto: el precio publicado (L 4,000 o L 3,500) se mantiene sin comisión adicional mediante link de pago.</p>
+        </details>
+        <details>
+          <summary>¿Puedo apartar el equipo antes de que se publique en redes?</summary>
+          <p>Sí, esta preventa es primero para conocidos. Escríbeme al 3171-0020 para validar stock en el momento.</p>
+        </details>
+        <details>
+          <summary>¿Cómo reviso las fotos originales del modelo?</summary>
+          <p>Toca cualquier imagen para abrir el visor ampliado o usa los enlaces directos a las imágenes oficiales de OPPO y Motorola.</p>
+        </details>
+      </div>
+    </section>
+  </div>
+
+  <div class="modal-backdrop-fallback" id="lightboxBackdrop" onclick="closeModal()"></div>
+  <dialog class="ios-modal" id="lightbox">
+    <img id="lightboxImg" src="" alt="" />
+    <div style="margin-top:12px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;">
+      <span id="lightboxCaption" style="color:var(--soft); font-size:0.9rem;"></span>
+      <div style="display:flex; gap:10px; align-items:center;">
+        <a id="lightboxExt" class="ext-link" href="#" target="_blank" rel="noopener noreferrer">Abrir enlace directo</a>
+        <button type="button" class="btn btn-ghost" onclick="closeModal()">Cerrar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast">Mensaje copiado</div>
+
+  <div class="dock">
+    <div class="dock-inner">
+      <div class="dock-meta">
+        <strong>OPPO A40</strong> L 4,000 · <strong>Moto G06</strong> L 3,500 · <span id="dockPay">Link VISA/MC 0% comisión</span>
+      </div>
+      <a class="btn btn-wa" style="padding:10px 18px;" data-model="OPPO A40 o Motorola Moto G06" href="#">
+        WhatsApp 3171-0020
+      </a>
+    </div>
+  </div>
+
+  <script>
+    const WHATSAPP_NUMBER = "50431710020";
+    const oppoImg = "https://www.oppo.com/content/dam/oppo/common/mkt/v2-2/a40-a3-a40m-a60/product/red-purple.png";
+    const motoImg = "https://assets.motorola.com/global/lagos/motorola_g06_highlight_m_.png";
+    let selectedPay = "Link de pago VISA / Mastercard (0% comisión)";
+
+    const segButtons = document.querySelectorAll(".seg-btn");
+    const dockPay = document.getElementById("dockPay");
+    const toast = document.getElementById("toast");
+
+    function showToast(text) {
+      toast.textContent = text;
+      toast.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => toast.classList.remove("show"), 1900);
+    }
+
+    function buildMessage(model) {
+      return `Hola, te escribo por la preventa de conocidos: me interesa el ${model}. Modalidad: ${selectedPay}. ¿Sigue disponible para enviarme el link de pago?`;
+    }
+
+    function syncWhatsApp() {
+      dockPay.textContent = selectedPay;
+      document.querySelectorAll(".btn-wa").forEach((btn) => {
+        const model = btn.dataset.model || "celulares nuevos en caja";
+        const msg = buildMessage(model);
+        btn.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+        btn.target = "_blank";
+        btn.rel = "noopener";
+      });
+    }
+
+    async function copyText(text, label = "Mensaje copiado") {
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(label);
+      } catch (_) {
+        prompt("Copia este mensaje:", text);
+      }
+    }
+
+    function copyModelMsg(model) {
+      copyText(buildMessage(model), `Mensaje de ${model} copiado`);
+    }
+
+    function openModal(src, caption) {
+      const dlg = document.getElementById("lightbox");
+      const backdrop = document.getElementById("lightboxBackdrop");
+      document.getElementById("lightboxImg").src = src;
+      document.getElementById("lightboxCaption").textContent = caption;
+      document.getElementById("lightboxExt").href = src;
+      if (typeof dlg.showModal === "function") {
+        try {
+          dlg.showModal();
+          return;
+        } catch (_) {}
+      }
+      dlg.classList.add("open");
+      backdrop.classList.add("open");
+    }
+
+    function closeModal() {
+      const dlg = document.getElementById("lightbox");
+      const backdrop = document.getElementById("lightboxBackdrop");
+      if (dlg.open && typeof dlg.close === "function") {
+        dlg.close();
+      }
+      dlg.classList.remove("open");
+      backdrop.classList.remove("open");
+    }
+
+    segButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        segButtons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        selectedPay = btn.dataset.pay;
+        syncWhatsApp();
+        showToast("Modalidad actualizada");
+      });
+    });
+
+    document.getElementById("copySummaryBtn").addEventListener("click", () => {
+      const msg = `Preventa para conocidos (${selectedPay}): OPPO A40 L 4,000 / Moto G06 L 3,500. Escríbeme al 3171-0020.`;
+      copyText(msg, "Resumen copiado para WhatsApp");
+    });
+
+    if (window.matchMedia("(pointer: fine)").matches) {
+      document.querySelectorAll(".tilt-card").forEach((card) => {
+        card.addEventListener("mousemove", (e) => {
+          const r = card.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width - 0.5;
+          const y = (e.clientY - r.top) / r.height - 0.5;
+          card.style.transform = `perspective(900px) rotateX(${(-y * 4).toFixed(2)}deg) rotateY(${(x * 4).toFixed(2)}deg) translateY(-4px)`;
+        });
+        card.addEventListener("mouseleave", () => {
+          card.style.transform = "";
+        });
+      });
+    }
+
+    if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+    } else {
+      document.querySelectorAll(".reveal").forEach((el) => el.classList.add("visible"));
+    }
+
+    syncWhatsApp();
+  </script>
+</body>
+</html>
