@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Drops VIP · Celulares y Hallazgos Cool</title>
-  <meta name="description" content="Catálogo VIP de conocidos: OPPO A40, Motorola Moto G06 y nuevos hallazgos cool. Link de pago VISA y Mastercard sin comisión." />
+  <title>Cool Items for Sale · Celulares y Hallazgos</title>
+  <meta name="description" content="Catálogo Cool Items for Sale: OPPO A40, Motorola Moto G06 y nuevos hallazgos cool. Link de pago VISA y Mastercard sin comisión." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Drops VIP · OPPO A40 (L 4,000), Moto G06 (L 3,500) y más hallazgos" />
+  <meta property="og:title" content="Cool Items for Sale · OPPO A40 (L 4,000), Moto G06 (L 3,500) y más" />
   <meta property="og:description" content="Nuevos en caja y lotes rotativos · Pago VISA/Mastercard por link sin comisión · WhatsApp oculto hasta tocar el botón" />
-  <meta property="og:image" content="https://www.oppo.com/content/dam/oppo/common/mkt/v2-2/a40-a3-a40m-a60/product/red-purple.png" />
+  <meta property="og:image" content="preview.jpg" />
   <style>
     :root {
       --bg: #070b14;
@@ -445,7 +445,7 @@
     <nav class="topbar" aria-label="Navegación">
       <div class="brand">
         <span class="pulse-dot"></span>
-        <span>DROPS VIP · HALLAZGOS &amp; CELULARES</span>
+        <span>COOL ITEMS FOR SALE</span>
       </div>
       <div class="nav-pills">
         <a class="nav-pill" href="#equipos">Catálogo</a>
@@ -646,9 +646,9 @@
   <div class="dock">
     <div class="dock-inner">
       <div class="dock-meta">
-        <strong>Drops VIP</strong> · <span id="dockCount">2 items</span> · <span id="dockPay">Link VISA/MC 0% comisión</span>
+        <strong>Cool Items for Sale</strong> · <span id="dockCount">2 items</span> · <span id="dockPay">Link VISA/MC 0% comisión</span>
       </div>
-      <button type="button" class="btn btn-wa wa-trigger" style="padding:10px 18px;" data-model="un ítem del catálogo VIP">
+      <button type="button" class="btn btn-wa wa-trigger" style="padding:10px 18px;" data-model="un ítem de Cool Items for Sale">
         WhatsApp (oculto)
       </button>
     </div>
@@ -723,7 +723,7 @@
     }
 
     function buildMessage(model) {
-      return `Hola, te escribo por el catálogo VIP de conocidos: me interesa ${model}. Modalidad: ${selectedPay}. ¿Sigue disponible para enviarme el link de pago?`;
+      return `Hola, te escribo por Cool Items for Sale: me interesa ${model}. Modalidad: ${selectedPay}. ¿Sigue disponible para enviarme el link de pago?`;
     }
 
     function openWhatsApp(model, triggerEl) {
@@ -876,7 +876,7 @@
 
     document.getElementById("copySummaryBtn").addEventListener("click", () => {
       const list = CATALOG_ITEMS.map((i) => `${i.name} (${i.priceLabel})`).join(" · ");
-      copyText(`Drops VIP (${selectedPay}): ${list}.`, "Resumen copiado para WhatsApp");
+      copyText(`Cool Items for Sale (${selectedPay}): ${list}.`, "Resumen copiado para WhatsApp");
     });
 
     renderCatalog();
